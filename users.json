@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "104",
+      "name": "Ani",
+      "age": 56,
+      "level": "Senior",
+      "salary": 320000
+    },
+    {
+      "id": "105",
+      "name": "Arshak",
+      "age": 43,
+      "level": "Junior",
+      "salary": 230000
+    },
+    {
+      "id": "a31e",
+      "name": "Anna",
+      "age": 54,
+      "level": "Junior",
+      "salary": 200000
+    },
+    {
+      "id": "1243",
+      "name": "Ashot",
+      "age": 45,
+      "level": "Middle",
+      "salary": 180000
+    }
+  ]
+}
